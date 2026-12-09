@@ -1,20 +1,20 @@
 {
-  "name": "dargs",
-  "package": "dargs",
-  "version": "1.0.0",
-  "title": "مكتبة dargs — مكتبة dargs للغة APL للغة APL",
-  "description": "مكتبة dargs للغة APL. كلمات عربية للغة APL تلف حزمة dargs.",
-  "entry": "dargs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dargs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dargs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dargs"
+ "name": "dargs",
+ "package": "dargs",
+ "version": "1.0.0",
+ "title": "مكتبة dargs للغة APL",
+ "description": "مكتبة dargs للغة APL. كلمات عربية للغة APL تلف حزمة dargs.",
+ "entry": "dargs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dargs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dargs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dargs"
 }
